@@ -5,6 +5,11 @@
 ## Main menu
   esc - open main menu
 ## Controls
+* **← Left arrow** : Move the character one square left,
+* **→ Right arrow** : Move the character one square right,
+* **↑ Up arrow** : Move the character one square up,
+* **↓ Down arrow** : Move the character one square down,
+* **Esc** : open the main menu,
 ## Game screen
   moves
   level number
