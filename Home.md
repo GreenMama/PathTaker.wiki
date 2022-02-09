@@ -38,9 +38,16 @@ Proceed through a series of puzzle stages with the end goal of reaching a demon 
 # Create custom levels
 
 | Character | Description | Image |
-| --- | --- |
+| --- | --- | --- |
 | o | Empty space or v**o**id |x |
 | w | Fixed **w**all, cannot be moved |x |
+| s | **S**tone, can be moved |x |
+| p | S**p**ike trap |x |
+| sp | S**p**ike trap + Stone |x |
+| p0 | Switching S**p**ike trap, off |x |
+| p1 | Switching S**p**ike trap, on |x |
+| sp0 | Switching S**p**ike trap, off + Stone |x |
+| sp1 | Switching S**p**ike trap, on + Stone |x |
 
 o,o,o,o,o,o
 o,w,s,p,q,o
