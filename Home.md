@@ -39,8 +39,8 @@ Proceed through a series of puzzle stages with the end goal of reaching a demon 
 
 | Character | Description | Image |
 | --- | --- |
-| o | Empty space or v**o**id ||
-| w | Fixed **w**all, cannot be moved ||
+| o | Empty space or v**o**id | |
+| w | Fixed **w**all, cannot be moved | |
 
 o,o,o,o,o,o
 o,w,s,p,q,o
