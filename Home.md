@@ -25,9 +25,22 @@ PathTaker is a puzzle game inspired by [Helltaker](https://en.wikipedia.org/wiki
 
 ![](https://github.com/GreenMama/PathTaker/blob/main/docs/Controls1.png?raw=true) ![](https://github.com/GreenMama/PathTaker/blob/main/docs/Controls2.png?raw=true)
 ## Gameplay
-Proceed through a series of puzzle stages with the end goal of reaching a demon girl. On each puzzle stage, push stones and skeleton soldiers, avoid spike traps and while keep within a set moves limit.
-  moves
-  level number
-  objects
+Proceed through a series of puzzle stages with the end goal of reaching a demon girl. On each puzzle stage, push stones and skeleton soldiers, avoid spike traps and keep within a set moves limit.
+* Each move reduces the remaining moves limit by 1
+* Each stone push or skeleton push reduces the remaining moves limit by 1
+* Each spike trap reduces the remaining moves limit by 2 (1 move + 1 extra)
+
+* Number of remaining **moves** is shown in the upper left corner
+* **Level number** is shown in the upper right corner
+
 # Create custom Levels
+
+o,o,o,o,o,o
+o,w,s,p,q,o
+o,sp,sp0,sp1,s,o
+o,k,p1,p0,g,o
+o,mr,mr,mr,mr,o
+h,o,o,o,o,o
+
+
 # Play Custom Levels
