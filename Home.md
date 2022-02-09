@@ -35,7 +35,12 @@ Proceed through a series of puzzle stages with the end goal of reaching a demon 
 * Number of remaining **moves** is shown in the upper left corner
 * **Level number** is shown in the upper right corner
 
-# Create custom Levels
+# Create custom levels
+
+| Character | Description | Image |
+| --- | --- |
+| o | Empty space or v**o**id ||
+| w | Fixed **w**all, cannot be moved ||
 
 o,o,o,o,o,o
 o,w,s,p,q,o
