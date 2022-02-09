@@ -56,19 +56,17 @@ Proceed through a series of puzzle stages with the end goal of reaching a demon 
 
 
 ## Examples
-| File name | CSV file data | Custom level in the game |
-| 1 | Moves,5
-w,p,q
-w,o,s
-h,mr,o | 1 | 
 
+**File name:** levels\level1.csv  
 
-o,o,o,o,o,o
-o,w,s,p,q,o
-o,sp,sp0,sp1,s,o
-o,k,p1,p0,g,o
-o,mr,mr,mr,mr,o
-h,o,o,o,o,o
+**CSV file data:**  
+Moves,5    
+w,p,q    
+w,o,s    
+h,mr,o  
+
+**Level in the game:**
+
 
 
 # Play Custom Levels
