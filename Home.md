@@ -36,23 +36,26 @@ Proceed through a series of puzzle stages with the end goal of reaching a demon 
 * **Level number** is shown in the upper right corner
 
 # Create custom levels
+* Create a CSV file in "levels" folder with name "levelX.csv"   (i.e.  level1.csv,  level2.csv, etc)
+* 1-st row should contain Moves,N  (N is the number of moves at level start)
+* other rows should contain comma separated list of character codes
 
 | Char code | Description | Image |
 | --- | --- | --- |
-| o | Empty space or v**o**id |x |
-| w | Fixed **w**all, cannot be moved |x |
-| s | **S**tone, can be moved |x |
-| p | S**p**ike trap |x |
-| sp | S**p**ike trap + Stone |x |
-| p0 | Switching S**p**ike trap, off |x |
-| p1 | Switching S**p**ike trap, on |x |
-| sp0 | Switching S**p**ike trap, off + Stone |x |
-| sp1 | Switching S**p**ike trap, on + Stone |x |
-| mr | Skeleton **m**onster |x |
-| k | **K**ey |x |
-| g | **G**ate |x |
-| q | **Q**ueen or demon girl  |x |
-| h | **H**ero  |x |
+| o | Empty space or v**o**id |  |
+| w | Fixed **w**all, cannot be moved |  |
+| s | **S**tone, can be moved |  |
+| p | S**p**ike trap |  |
+| sp | S**p**ike trap + Stone |  |
+| p0 | Switching S**p**ike trap, off |  |
+| p1 | Switching S**p**ike trap, on |  |
+| sp0 | Switching S**p**ike trap, off + Stone |  |
+| sp1 | Switching S**p**ike trap, on + Stone |  |
+| mr | Skeleton **m**onster |  |
+| k | **K**ey |  |
+| g | **G**ate |  |
+| q | **Q**ueen or demon girl  |  |
+| h | **H**ero  |  |
 
 
 ## Examples
@@ -106,3 +109,6 @@ h,o,o,o,o,o
 # Play Custom Levels
 * Run the game
 * Select "Custom Game" item from the main menu
+
+# Enjoy the GAME!
+
