@@ -75,10 +75,11 @@ h,mr,o
 **File name:** levels\level2.csv  
 
 **CSV file data:**  
-Moves,5    
-w,p,q    
-w,o,s    
-h,mr,o  
+Moves,9  
+w,w,q,w  
+w,o,s,o  
+p,s,o,o  
+h,o,o,o   
 
 **Level in the game:**
 
@@ -90,10 +91,13 @@ h,mr,o
 **File name:** levels\level1.csv  
 
 **CSV file data:**  
-Moves,5    
-w,p,q    
-w,o,s    
-h,mr,o  
+Moves,40  
+o,o,o,o,o,o  
+o,w,s,p,q,o  
+o,sp,sp0,sp1,s,o  
+o,k,p1,p0,g,o  
+o,mr,mr,mr,mr,o  
+h,o,o,o,o,o   
 
 **Level in the game:**
 
