@@ -1,13 +1,13 @@
 # About
+PathTaker is a puzzle game inspired by [Helltaker](https://en.wikipedia.org/wiki/Helltaker), but additionally it lets you design, test and share new custom levels for free! 
 # Installation
 1. Download the PathTaker zip file [here](https://github.com/GreenMama/PathTaker/raw/main/PathTaker.zip)
-2. Save it locally on your PC
-3. Unzip PathTaker.zip file
-4. Run PathTaker.exe
+1. Unzip PathTaker.zip file to any local folder
+1. Run PathTaker.exe
 
 ![](https://github.com/GreenMama/PathTaker/blob/main/docs/Install1.png?raw=true)
-# Play
-## Run the game
+
+# Game
 ## Main menu
   esc - open main menu
 ## Controls
