@@ -30,6 +30,8 @@ Proceed through a series of puzzle stages with the end goal of reaching a demon 
 * Each stone push or skeleton push reduces the remaining moves limit by 1
 * Each spike trap reduces the remaining moves limit by 2 (1 move + 1 extra)
 
+![](https://github.com/GreenMama/PathTaker/blob/main/docs/Gameplay1.png?raw=true)
+
 * Number of remaining **moves** is shown in the upper left corner
 * **Level number** is shown in the upper right corner
 
