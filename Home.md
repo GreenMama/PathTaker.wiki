@@ -9,7 +9,13 @@ PathTaker is a puzzle game inspired by [Helltaker](https://en.wikipedia.org/wiki
 
 # Game
 ## Main menu
-  esc - open main menu
+![](https://github.com/GreenMama/PathTaker/blob/main/docs/Menu1.png?raw=true)
+
+* **New Game**:  Start a new "classic" game from the 1st level
+* **Custom Game**:  Start a new game with custom levels. The game will read level's design from "levels" folder (i.e. level1.csv, level2.csv, and so on) 
+* **Continue** or ***Esc* button:  return to the game play
+* **Quit**:  exit the game
+
 ## Controls
 * **← Left arrow** : Move the character one square left,
 * **→ Right arrow** : Move the character one square right,
