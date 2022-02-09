@@ -1,5 +1,11 @@
 # About
 # Installation
+1. Download the PathTaker zip file [here](https://github.com/GreenMama/PathTaker/raw/main/PathTaker.zip)
+2. Save it locally on your PC
+3. Unzip PathTaker.zip file
+4. Run PathTaker.exe
+
+![](https://github.com/GreenMama/PathTaker/blob/main/docs/Install1.png?raw=true)
 # Play
 ## Run the game
 ## Main menu
