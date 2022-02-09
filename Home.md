@@ -37,7 +37,7 @@ Proceed through a series of puzzle stages with the end goal of reaching a demon 
 
 # Create custom levels
 
-| Character | Description | Image |
+| Char code | Description | Image |
 | --- | --- | --- |
 | o | Empty space or v**o**id |x |
 | w | Fixed **w**all, cannot be moved |x |
@@ -51,8 +51,17 @@ Proceed through a series of puzzle stages with the end goal of reaching a demon 
 | mr | Skeleton **m**onster |x |
 | k | **K**ey |x |
 | g | **G**ate |x |
-| q | **Q**een or demon girl  |x |
+| q | **Q**ueen or demon girl  |x |
 | h | **H**ero  |x |
+
+
+## Examples
+| File name | CSV file data | Custom level in the game |
+| 1 | Moves,5
+w,p,q
+w,o,s
+h,mr,o | 1 | 
+
 
 o,o,o,o,o,o
 o,w,s,p,q,o
