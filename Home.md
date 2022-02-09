@@ -48,6 +48,11 @@ Proceed through a series of puzzle stages with the end goal of reaching a demon 
 | p1 | Switching S**p**ike trap, on |x |
 | sp0 | Switching S**p**ike trap, off + Stone |x |
 | sp1 | Switching S**p**ike trap, on + Stone |x |
+| mr | Skeleton **m**onster |x |
+| k | **K**ey |x |
+| g | **G**ate |x |
+| q | **Q**een or demon girl  |x |
+| h | **H**ero  |x |
 
 o,o,o,o,o,o
 o,w,s,p,q,o
