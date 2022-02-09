@@ -67,6 +67,38 @@ h,mr,o
 
 **Level in the game:**
 
+![](https://github.com/GreenMama/PathTaker/blob/main/docs/Sample1.png?raw=true)
 
+
+***
+
+**File name:** levels\level2.csv  
+
+**CSV file data:**  
+Moves,5    
+w,p,q    
+w,o,s    
+h,mr,o  
+
+**Level in the game:**
+
+![](https://github.com/GreenMama/PathTaker/blob/main/docs/Sample2.png?raw=true)
+
+
+***
+
+**File name:** levels\level1.csv  
+
+**CSV file data:**  
+Moves,5    
+w,p,q    
+w,o,s    
+h,mr,o  
+
+**Level in the game:**
+
+![](https://github.com/GreenMama/PathTaker/blob/main/docs/Sample3.png?raw=true)
 
 # Play Custom Levels
+* Run the game
+* Select "Custom Game" item from the main menu
